@@ -18,7 +18,8 @@
 <p>You need to have a good set of baby hair clippers to cut your bay hair successfully and safely.Enssu baby hair clippers are definitely some of the best tools for cutting hair available today.</p>
 <p><strong>About Enssu:</strong></p>
 <p>Enssu design, develop, manufacture and sell baby nursing &amp; feeding electric appliances such as<span>&nbsp;</span><a href="https://www.gzenssu.com/">Baby Hair Clipper</a>/Trimmer, Baby Feeding Bottle Warmer, Baby Thermostat, Baby Feeding Bottle Sterilizer, Baby Electric Nail Polisher, etc.</p>
-<p><img src="https://www.gzenssu.com/wp-content/uploads/sites/279/2018/11/About-Enssu.jpg" border="0" alt="" width="755" height="755" /></p>
+<p><img src="https://www.gzenssu.com/wp-content/uploads/sites/279/2018/11/About-Enssu.jpg" border="0" alt="" width="755" height="755" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p>Free shipping coupon code: <strong><span style="color: red;">freeshipping</span></strong> on any order from <a href="https://www.gzenssu.com/products/best-vacuum-hair-clippers-enssu-ceramic-blade-soundless-electric-automatic-inhaling-vacuum-baby-hair-cutter-and-trimmers/"><strong>gzenssu.com</strong></a>&nbsp;</p>
 <p><strong>For more about Enssu,Please contact:</strong></p>
 <p>Company:Guangzhou Enssu Baby Products Co., Ltd.</p>
 <p>Contact Person:Tommy Zhong</p>
